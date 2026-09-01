@@ -1,6 +1,6 @@
 # 👋 Hola, soy Matías
 
-💻 Desarrollador Web Full-Stack especializado en la creación de aplicaciones modernas, escalables y mantenibles.
+💻 Backend Software Developer especializado en la creación de aplicaciones modernas, escalables y mantenibles.
 
 Tengo experiencia desarrollando proyectos completos (frontend + backend), aplicando buenas prácticas, arquitectura modular y herramientas actuales del ecosistema JavaScript.
 
@@ -15,14 +15,14 @@ Tengo experiencia desarrollando proyectos completos (frontend + backend), aplica
 
 ## 🧰 Tecnologías principales:
 
-- Frontend:
-HTML5, CSS3, Sass, Bootstrap, Tailwind, JavaScript (ES6+), TypeScript, React, Next.js
-
 - Backend:
 Node.js, Express, Nest.js, Next.js, PHP
 
 - Bases de datos:
 MongoDB, MySQL, Sequelize (ORM)
+
+- Frontend:
+HTML5, CSS3, Sass, Bootstrap, Tailwind, JavaScript (ES6+), TypeScript, React, Next.js
 
 - Testing:
 Mocha, Chai, SuperTest, Artillery
